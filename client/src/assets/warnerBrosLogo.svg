@@ -1,0 +1,9 @@
+<svg width="220" height="48" viewBox="0 0 220 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <g>
+    <path d="M24 2L42 8V22C42 31.6 34.8 40.1 24 44C13.2 40.1 6 31.6 6 22V8L24 2Z" fill="#0A2A66"/>
+    <path d="M24 5.2L39 10V22C39 30 33.1 37 24 40.4C14.9 37 9 30 9 22V10L24 5.2Z" stroke="white" stroke-width="1.6"/>
+    <text x="24" y="27" text-anchor="middle" font-size="12" font-family="Arial, sans-serif" font-weight="700" fill="white">WB</text>
+  </g>
+  <text x="54" y="20" font-size="12" font-family="Arial, sans-serif" font-weight="700" fill="white">WARNER BROS.</text>
+  <text x="54" y="35" font-size="11" font-family="Arial, sans-serif" fill="#E5E7EB">PICTURES</text>
+</svg>

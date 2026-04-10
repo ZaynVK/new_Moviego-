@@ -1,0 +1,12 @@
+{
+  "scripts": {
+    "server": "npm --prefix server run server",
+    "dev": "npm --prefix client run dev",
+    "build": "npm --prefix client run build",
+    "lint": "npm --prefix client run lint"
+  },
+  "dependencies": {
+    "@clerk/clerk-react": "^5.60.0",
+    "react-router-dom": "^7.13.0"
+  }
+}

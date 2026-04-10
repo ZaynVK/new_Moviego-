@@ -1,0 +1,138 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #111111;
+  --color-primary-soft: #2f2f32;
+  --color-surface: #ffffff;
+  --color-surface-elevated: #f7f7f8;
+  --color-border: #e5e5e8;
+  --color-muted: #6b7280;
+  --color-accent-purple: #5b3cc4;
+  --color-accent-green: #0f4d3b;
+  --color-accent-scarlet: #a4162f;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+* {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  scrollbar-width: thin;
+  scrollbar-color: #c9c9ce #f7f7f8;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none !important;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+body {
+  color: #111111;
+  background:
+    radial-gradient(circle at 0% 0%, #f3f4f6 0%, transparent 30%),
+    radial-gradient(circle at 100% 100%, #eff1f5 0%, transparent 35%),
+    #ffffff;
+  overflow-x: hidden;
+}
+
+a {
+  color: inherit;
+}
+
+::selection {
+  color: #ffffff;
+  background: #111111;
+}
+
+.accent-selected {
+  color: #ffffff;
+  border-color: transparent;
+  background: linear-gradient(
+    140deg,
+    var(--color-accent-purple) 0%,
+    var(--color-accent-scarlet) 55%,
+    var(--color-accent-green) 100%
+  );
+  box-shadow: 0 12px 24px rgba(91, 60, 196, 0.28);
+}
+
+.accent-selected-green {
+  color: #ffffff;
+  border-color: transparent;
+  background: linear-gradient(145deg, var(--color-accent-green) 0%, #1b6a53 100%);
+  box-shadow: 0 8px 20px rgba(15, 77, 59, 0.24);
+}
+
+.btn-premium {
+  color: #ffffff;
+  border-color: transparent;
+  background: linear-gradient(
+    140deg,
+    var(--color-accent-purple) 0%,
+    var(--color-accent-scarlet) 45%,
+    #c6254b 100%
+  );
+  box-shadow: 0 12px 26px rgba(120, 46, 126, 0.28);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+}
+
+.btn-premium:hover {
+  filter: brightness(1.05);
+  transform: translateY(-1px);
+  box-shadow: 0 14px 30px rgba(120, 46, 126, 0.32);
+}
+
+.btn-buy-ticket {
+  color: #ffffff;
+  border-color: #111111;
+  background: #111111;
+  box-shadow: 0 10px 22px rgba(17, 17, 17, 0.22);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+}
+
+.btn-buy-ticket:hover {
+  background: #27272a;
+  transform: translateY(-1px);
+}
+
+.btn-choose-date {
+  color: #ffffff;
+  border-color: transparent;
+  background: linear-gradient(135deg, #111111 0%, #2f2f33 50%, #4a4a50 100%);
+  box-shadow: 0 10px 22px rgba(17, 17, 17, 0.26);
+}
+
+.btn-show-more {
+  color: #ffffff;
+  border-color: #111111;
+  background: #111111;
+  box-shadow: 0 10px 22px rgba(17, 17, 17, 0.22);
+}
+
+.btn-show-more:hover {
+  background: #27272a;
+}
+
+.date-pill-selected {
+  color: #ffffff;
+  border-color: transparent;
+  background: linear-gradient(145deg, #4f2bb8 0%, #6b3cd3 50%, #7c4dff 100%);
+  box-shadow: 0 10px 22px rgba(91, 60, 196, 0.28);
+}
+
+.theater-selected {
+  color: #ffffff;
+  border-color: transparent;
+  background: linear-gradient(140deg, #3c1d82 0%, #211630 58%, #111111 100%);
+  box-shadow: 0 14px 30px rgba(58, 34, 115, 0.28);
+}

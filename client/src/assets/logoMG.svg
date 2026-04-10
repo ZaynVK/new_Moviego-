@@ -1,0 +1,35 @@
+<svg
+  width="220"
+  height="48"
+  viewBox="0 0 220 48"
+  fill="none"
+  xmlns="http://www.w3.org/2000/svg"
+>
+  <!-- MovieGo text -->
+  <text
+    x=""
+    y="34"
+    font-size="32"
+    font-family="Segoe UI, Poppins, Arial, sans-serif"
+    font-weight="700"
+    fill="#6ea6ef"
+    letter-spacing="0.5"
+  >
+    MovieGo
+  </text>
+
+  <!-- Plus sign -->
+  <text
+    x="143"
+    y="34"
+    font-size="32"
+    font-family="Segoe UI, Poppins, Arial, sans-serif"
+    font-weight="700"
+    fill="#ffffff"
+    stroke="#000000"
+    stroke-width="2.7"
+    paint-order="stroke fill"
+  >
+    +
+  </text>
+</svg>
